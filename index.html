@@ -88,6 +88,7 @@ h3{font:500 21px/1.25 var(--f-text);margin:0 0 var(--s1)}
 .hero{position:absolute;z-index:2;left:calc(48*var(--u));bottom:calc(86*var(--u));max-width:calc(900*var(--u))}
 .brand{font:600 max(16px,calc(15*var(--u)))/1.2 var(--f-brand);color:var(--teal);margin:0 0 calc(20*var(--u));letter-spacing:.02em}
 .brand span{color:var(--ink-2);font-weight:400}
+.brand .dot{font-style:normal}
 .title{font:300 calc(76*var(--u))/1.04 var(--f-display);margin:0 0 calc(26*var(--u));color:var(--ink)}
 .title .ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
 .title .ln>span{display:block;white-space:nowrap}
@@ -115,6 +116,7 @@ h3{font:500 21px/1.25 var(--f-text);margin:0 0 var(--s1)}
   .title .l1,.title .l2,.title .l3{letter-spacing:-.02em}
   .lede{font-size:16px;max-width:34ch}
   .brand span{display:block;margin-top:6px}
+  .brand .dot{display:none}
   .lede span{display:inline}
   .acts{flex-wrap:wrap;gap:14px 24px}
   .acts .link{padding:12px 0}
@@ -414,7 +416,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-of
   </div>
 
   <div class="hero">
-    <p class="brand">Садиба «12 Місяців» <span>· 4,6 у Google, 187 відгуків</span></p>
+    <p class="brand">Садиба «12 Місяців» <span><i class="dot">· </i>4,6 у Google, 187 відгуків</span></p>
     <h1 class="title"><span class="ln"><span class="l1">Садиба в лісі</span></span><span class="ln"><span class="l2">над Прутом.</span></span><span class="ln"><span class="l3">Чан чекає 12 місяців</span></span></h1>
     <p class="lede"><span>Прут за 50 метрів, траса за 100 метрів лісом,</span> <span>центр Ворохти за 5 хвилин. Чан і сауна у дворі.</span></p>
     <div class="acts">
